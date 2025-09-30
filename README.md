@@ -5,7 +5,6 @@
 ![JUnit5](https://img.shields.io/badge/Testing-JUnit5-yellow?logo=jest)
 ![Maven](https://img.shields.io/badge/Build-Maven-orange?logo=apachemaven)
 ![H2 Database](https://img.shields.io/badge/Database-H2-lightgrey?logo=h2)
-![License](https://img.shields.io/badge/License-MIT-green)
 ![Code Coverage](https://img.shields.io/badge/Coverage-100%25-brightgreen)
 ![Integration Test](https://img.shields.io/badge/Test-Integration-blueviolet)
 
